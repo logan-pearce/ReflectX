@@ -1,7 +1,7 @@
-Modeling GJ 876 b & c with ReflectX and Picaso/Virga
+Modeling GJ 876 b with ReflectX and Picaso/Virga
 ==========================================================
 
-Can we distinguish GJ 876 b and c atmosphere cases with ELTs like GMT/GMagAO-X?
+Can we distinguish GJ 876 b atmosphere cases with ELTs like GMT/GMagAO-X?
 
 GJ 876 is a four-planet system (b: Marcy et al. 1998, c: Marcy et al 2001, d: Rivera et al. 2005, e: Rivera et al. 2010), all of which have been detected through detailed RV.  GJ 876's proximity to Earth (4.7 pc, Gaia DR3) and the large mass/radius and separation of GJ 876 b and c make this an ideal system to be one of the first targets for reflected light exoplanet detection.
 
@@ -35,24 +35,6 @@ Known system parameters for the planets of interest, b and c:
    * - Mp
      - 2.2756 +/- 0.0045 Mjup
      - Rivera et al. 2010
-   * - **GJ 876 c:**
-     -
-     -
-   * - semi-major axis
-     - 0.1363 +0.0011/-0.0012 au
-     - Rosenthal et al. 2021
-   * - period
-     - 30.22902 +0.00052/-0.00055 d
-     - Rosenthal et al. 2021
-   * - eccentricity
-     - 0.25591 +/- 0.00093*
-     - Rivera et al. 2010
-   * - inclination
-     - 59 deg*
-     - Rivera et al. 2010
-   * - Mp
-     - 0.7142 +/- 0.0039 Mjup*
-     - Rivera et al. 2010
    * - **GJ 876:**
      -
      -
@@ -78,16 +60,35 @@ Known system parameters for the planets of interest, b and c:
      - 4.67207 +/- 0.00077 pc
      - Gaia DR3
 
+   ..    * - **GJ 876 c:**
+   ..   -
+   ..   -
+   .. * - semi-major axis
+   ..   - 0.1363 +0.0011/-0.0012 au
+   ..   - Rosenthal et al. 2021
+   .. * - period
+   ..   - 30.22902 +0.00052/-0.00055 d
+   ..   - Rosenthal et al. 2021
+   .. * - eccentricity
+   ..   - 0.25591 +/- 0.00093*
+   ..   - Rivera et al. 2010
+   .. * - inclination
+   ..   - 59 deg*
+   ..   - Rivera et al. 2010
+   .. * - Mp
+   ..   - 0.7142 +/- 0.0039 Mjup*
+   ..   - Rivera et al. 2010
 
-:sup:`*` Rivera et al. 2010 and other references enforce co-planarity with GJ 876 b to derive properties for GJ 876 c.  
+
+.. :sup:`*` Rivera et al. 2010 and other references enforce co-planarity with GJ 876 b to derive properties for GJ 876 c.  
     
 
 GJ 876 b
 ---------
 
-.. image:: https://zenodo.org/badge/DOI/10.5281/zenodo.11130477.svg
-  :target: https://doi.org/10.5281/zenodo.11130477
-`Download the models <https://doi.org/10.5281/zenodo.11130477>`_
+.. image:: https://zenodo.org/badge/DOI/10.5281/zenodo.24615076.svg
+  :target: https://doi.org/10.5281/zenodo.24615076
+`Download the models <https://doi.org/10.5281/zenodo.24615076>`_
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 
@@ -151,118 +152,118 @@ This appears to be due to the behavior of water clouds. At high viewing angle (:
    :width: 100 %
 
 
-GJ 876 c
----------
-.. note::
+.. GJ 876 c
+.. ---------
+.. .. note::
 
-   This section is based on an older model set and has not been recently updated as of Sep 9, 2026
+..    This section is based on an older model set and has not been recently updated as of Sep 9, 2026
 
-As discussed above, GJ 876 c does not have a well-constrained orbit.  Most references in the Exoplanet Archive enforce co-planarity with GJ 876 b to derive properties for GJ 876 c, resulting in a co-planar but highly eccentric (e=0.26) orbit.  
+.. As discussed above, GJ 876 c does not have a well-constrained orbit.  Most references in the Exoplanet Archive enforce co-planarity with GJ 876 b to derive properties for GJ 876 c, resulting in a co-planar but highly eccentric (e=0.26) orbit.  
 
-We modeled both orbit options for this planet.  First we adopted the co-planarity assumption with higher eccentricity and mass estimate. We also produced circular orbits assuming coplanarity (inc = 60) and for inc = 10, 45, and 80 deg.  
+.. We modeled both orbit options for this planet.  First we adopted the co-planarity assumption with higher eccentricity and mass estimate. We also produced circular orbits assuming coplanarity (inc = 60) and for inc = 10, 45, and 80 deg.  
 
-The eccentric orbit
-~~~~~~~~~~~~~~~~~~~
-For these models we adopted the inclination, eccentricity, and mass in the above table.  Given the high eccentricity, the planet-star separation varies significantly enough to potentially affect the atmophere model.
+.. The eccentric orbit
+.. ~~~~~~~~~~~~~~~~~~~
+.. For these models we adopted the inclination, eccentricity, and mass in the above table.  Given the high eccentricity, the planet-star separation varies significantly enough to potentially affect the atmophere model.
 
-We sampled the viewing phase parameter space in 25 degree phase angles.  This figure shows the phase sample points along the orbit as viewed in the plane of the sky.  The thick black markers show inferior (diamond) and superior (circle) conjunction; black X's mark the phase sampling for the model suite; the red dashed line marks the line of nodes, with phase>90 being towards the observer and phase<90 being away from the observer.  The solid grey circles mark the size of 1 :math:`\lambda`/D for MagAO-X (diameter = 6.5m; larger circle) and for GMagAO-X (diameter = 25.4m; smaller circle) at 800 nm.  The dotted grey lines mark the size of :math:`2 \times \lambda`/D for each.  The middle figure shows the same in separation as a function of time (parameterized as orbital mean anomaly).  The bottom figure shows the phase and separation sampling as a function of planet-star separation.
+.. We sampled the viewing phase parameter space in 25 degree phase angles.  This figure shows the phase sample points along the orbit as viewed in the plane of the sky.  The thick black markers show inferior (diamond) and superior (circle) conjunction; black X's mark the phase sampling for the model suite; the red dashed line marks the line of nodes, with phase>90 being towards the observer and phase<90 being away from the observer.  The solid grey circles mark the size of 1 :math:`\lambda`/D for MagAO-X (diameter = 6.5m; larger circle) and for GMagAO-X (diameter = 25.4m; smaller circle) at 800 nm.  The dotted grey lines mark the size of :math:`2 \times \lambda`/D for each.  The middle figure shows the same in separation as a function of time (parameterized as orbital mean anomaly).  The bottom figure shows the phase and separation sampling as a function of planet-star separation.
 
-.. image:: images/GJ876c-Model-phase-sampling.png
-   :width: 100 %
+.. .. image:: images/GJ876c-Model-phase-sampling.png
+..    :width: 100 %
 
-.. image:: images/GJ876c-Model-phase-sampling-planeofskySepvsTime.png
-   :width: 100 %
+.. .. image:: images/GJ876c-Model-phase-sampling-planeofskySepvsTime.png
+..    :width: 100 %
 
-.. image:: images/GJ876c-Model-phase-sampling-PhysicalSepvsTime.png
-   :width: 100 %
-
-
-
-Results
-~~~~~~~
+.. .. image:: images/GJ876c-Model-phase-sampling-PhysicalSepvsTime.png
+..    :width: 100 %
 
 
-This figure shows GJ 876 c models for C/O = 1.0 in J and H-i space for three phases for 7 cloud conditions.  We see that for some cases the planet actually gets brighter at higher phases.
 
-.. image:: images/GJ876c-cto1.0-contrast-vs-clouds-CMD-3phases.png
-   :width: 100 %
-
-This is also seen in phase curves:
-
-.. image:: images/GJ876c-r-cto1.0-phase-curve.png
-   :width: 100 %
-.. image:: images/GJ876c-z-cto1.0-phase-curve.png
-   :width: 100 %
-
-In z band we see the kzz=1e11/fsed=1 cloud model getting brighter at higher phases, even brighter than at full phase.  The kzz=1e9/fsed=6 case also shows a sharp bend at phase=110 deg.  **Why do we see these features?**
-
-**Effect of separation on results for the eccentric orbit:**
+.. Results
+.. ~~~~~~~
 
 
-As described above, the eccentric orbit coupled with the relatively close semi-major axis means the separation wrt the star changes significantly throughout the orbit.  This figure shows the phase along the orbit as viewed in the orbit plane, with the separation at four phases marked in orange.
+.. This figure shows GJ 876 c models for C/O = 1.0 in J and H-i space for three phases for 7 cloud conditions.  We see that for some cases the planet actually gets brighter at higher phases.
 
-.. image:: images/GJ876c-Model-phase-sampling-PhysicalSepvsTime-4phases-marked.png
-   :width: 100 %
+.. .. image:: images/GJ876c-cto1.0-contrast-vs-clouds-CMD-3phases.png
+..    :width: 100 %
 
-We see that the closest points of the orbit correspond to larger (more crescent) viewing phase angles for the observer, so there is a trade off in reflected light flux between decreasing flux due to phase and increasing contrast with closer separation (contrast :math:`\propto 1/r^2`) and hotter atm/clouds.
+.. This is also seen in phase curves:
 
-The contrast for a Lambertian sphere (uniform albedo spaitially and spectrally) is given by Eqn 1 in Cahoy et al. 2010:
+.. .. image:: images/GJ876c-r-cto1.0-phase-curve.png
+..    :width: 100 %
+.. .. image:: images/GJ876c-z-cto1.0-phase-curve.png
+..    :width: 100 %
 
-.. math::
+.. In z band we see the kzz=1e11/fsed=1 cloud model getting brighter at higher phases, even brighter than at full phase.  The kzz=1e9/fsed=6 case also shows a sharp bend at phase=110 deg.  **Why do we see these features?**
 
-   C =  A_{g} \left(\frac{R_{p}}{r} \right)^{2} \; [\sin{\alpha} + (\pi - \alpha) \cos{\alpha}]\frac{1}{\pi}
-
-where :math:`A_{g}` is the geometric albedo, :math:`R_{p}` is the planet radius, :math:`r` is the separation in the orbit plane, and :math:`\alpha` is the phase.  The phase term is of order :math:`10^{0}` while the :math:`\left(\frac{R_{p}}{r} \right)^{2}` term is of order :math:`10^{-6}`, so even though contrast goes as :math:`\left(\frac{1}{r} \right)^{2}`, the phase term has a greater effect on the observed contrast in the ranges we are interested in and the separation effect is negligble when considering simply the Lambertian contrast.  
-
-
-However the higher stellar flux at closer separations does impact the model climate solution and cloud behavior. In the plot below we show the pressure-temperature profile for models with C/O = 1.0 and at phases 60, 120, and 140 deg. The higher phase angles are closer to the star; 140 deg is at ~0.10 au, 120 deg at ~0.15 au, and 60 deg is at ~0.17 au.  Below we show the PT profiles from the Picaso climate solution plotted over the condensation curves for various molecular species.  The inset shows the region where the PT profiles cross the curves of interest. We see that the hotter, more crescent phases cross the S8 (sulfer haze) curve at higher altitudes enabling taller, thicker haze clouds, and that hotter models don't cross the water curve at all.
-
-.. image:: images/GJ876c-ecc025-PTprofiles.png
-   :width: 100 %
-
-The plot below shows the orbit as above.  Points within the purple region are too hot for water clouds to condense in these models.
-
-.. image:: images/GJ876c-Model-phase-sampling-PhysicalSepvsTime-4phases-marked-whereH2Ocondensemarked.png
-   :width: 100 %
+.. **Effect of separation on results for the eccentric orbit:**
 
 
-**So why do some models increase in brightness as they decrease in illuminated area (increase viewing phase)?**
+.. As described above, the eccentric orbit coupled with the relatively close semi-major axis means the separation wrt the star changes significantly throughout the orbit.  This figure shows the phase along the orbit as viewed in the orbit plane, with the separation at four phases marked in orange.
 
-The plot below shows spectra for two cloud conditions and four different phases.  All models have f_sed = 1, and the case for k_zz = 1e11 and 1e9 are presented.  The f_sed = 1/k_zz = 1e11 case (blue) corresponds to the pink triangle curve in phase curve plots, which shows a dramatic brightening at higher phases, especially for redder passbands; the f_sed = 1/k_zz = 1e9 case (red) corresponds to the pink circle curve and does not show this behavior.
+.. .. image:: images/GJ876c-Model-phase-sampling-PhysicalSepvsTime-4phases-marked.png
+..    :width: 100 %
 
-On the right we show the contrast as a function of wavelength for all models, with the filter curved used in this analysis shown below in grey.  Fainter colors correspond to higher phase angles.  Phases :math:`<` 115 deg are within the region where water can condense while phases :math:`>` 115 deg are too hot for wzter clouds.  On the left we show the cloud optical depth (tau) as a function of altitude (parameterized by pressure) for the same models.  For the f_sed = 1/k_zz = 1e11 case (blue), which includes vigorous vertical mixing, the sulfer cloud optical depth increases for the hotter models.  Looking at the spectra, the hotter models are more reflective due to the thicker clouds, especially in redder passbands.  We observe the  opposite behavior for the k_zz = 1e9 case (red; less vigorous vertical mixing) where the cloud opacity and vetical thickness decreases for hotter models; colder models are more reflective for this case.  The effect of the cloud optical depth explains the phase curve for these models.
+.. We see that the closest points of the orbit correspond to larger (more crescent) viewing phase angles for the observer, so there is a trade off in reflected light flux between decreasing flux due to phase and increasing contrast with closer separation (contrast :math:`\propto 1/r^2`) and hotter atm/clouds.
 
-.. image:: images/GJ876c-spectra-fsed1-wOPD.png
-   :width: 100 %
+.. The contrast for a Lambertian sphere (uniform albedo spaitially and spectrally) is given by Eqn 1 in Cahoy et al. 2010:
 
-The plot below shows the same parameters for f_sed = 6 (the higher f_sed corresponds to thinner clouds compared to the above plot with f_sed =1).  Here the effect of H2O clouds is clear.  For models with phases :math:`<` 115 deg water cloud condense between :math:`10^{0}` and :math:`10^{-1}` bars.  For hotter models with phases :math:`>` 115 deg the water clouds are absent and the overall cloud optical depth decreases, causing the jump seen in the phase curve for k_zz = 1e9 (orange circle curve).  
+.. .. math::
 
-.. image:: images/GJ876c-spectra-fsed6-wOPD.png
-   :width: 100 %
+..    C =  A_{g} \left(\frac{R_{p}}{r} \right)^{2} \; [\sin{\alpha} + (\pi - \alpha) \cos{\alpha}]\frac{1}{\pi}
 
-But why is that jump not seen in the phase curve for the k_zz = 1e11 case?  As seen in the above plot, cloud optical depth for the more vigorous mixing case is significantly less than the k_zz = 1e11 case here.
-
-The plot below show the opacity sources responsible for photo attenuation in these models: gas opacity (blue), cloud opacity (teal), and Rayleigh opacity (green).  The highest altitude (lowest pressure) source at any given wavelength is the dominant source in that region.  The top two plots show the f_sed = 6/k_zz = 1e9 models for the cooler (left; H2O+S8 clouds) and hotter (right; S8 clouds only).  For the H2O+S8 cloud models the clouds dominate in bluest wavelengths, and decrease in dominance as the H2O clouds are removed.
-
-.. image:: images/GJ876c-photo-attenuation-fsed6-kzz1e9-phase40.png
-   :width: 49 %
-.. image:: images/GJ876c-photo-attenuation-fsed6-kzz1e9-phase140.png
-   :width: 49 %
-
-For the k_zz = 1e11 case however, the clouds are so small and optically thin that they do not contribute to photon attenuation at all.  The spectrum is dominated by gas opacity everywhere except blueward of 0.5 um where Rayleigh dominates (seen as a decrease in contrast in that region in the above spectrum).  The removal of the H2O clouds makes no difference. These models match the cloud-free models in all meaningful respects.  **We will not be able to distinguish this cloud condition from the cloud-free condition.**
-
-.. image:: images/GJ876c-photo-attenuation-fsed6-kzz1e11-phase40.png
-   :width: 49 %
-.. image:: images/GJ876c-photo-attenuation-fsed6-kzz1e11-phase140.png
-   :width: 49 %
+.. where :math:`A_{g}` is the geometric albedo, :math:`R_{p}` is the planet radius, :math:`r` is the separation in the orbit plane, and :math:`\alpha` is the phase.  The phase term is of order :math:`10^{0}` while the :math:`\left(\frac{R_{p}}{r} \right)^{2}` term is of order :math:`10^{-6}`, so even though contrast goes as :math:`\left(\frac{1}{r} \right)^{2}`, the phase term has a greater effect on the observed contrast in the ranges we are interested in and the separation effect is negligble when considering simply the Lambertian contrast.  
 
 
-Conclusion
-~~~~~~~~~~
+.. However the higher stellar flux at closer separations does impact the model climate solution and cloud behavior. In the plot below we show the pressure-temperature profile for models with C/O = 1.0 and at phases 60, 120, and 140 deg. The higher phase angles are closer to the star; 140 deg is at ~0.10 au, 120 deg at ~0.15 au, and 60 deg is at ~0.17 au.  Below we show the PT profiles from the Picaso climate solution plotted over the condensation curves for various molecular species.  The inset shows the region where the PT profiles cross the curves of interest. We see that the hotter, more crescent phases cross the S8 (sulfer haze) curve at higher altitudes enabling taller, thicker haze clouds, and that hotter models don't cross the water curve at all.
 
-Returning to the color-magnitude diagram:
+.. .. image:: images/GJ876c-ecc025-PTprofiles.png
+..    :width: 100 %
 
-.. image:: images/GJ876c-cto1.0-contrast-vs-clouds-CMD-3phases.png
-   :width: 100 %
+.. The plot below shows the orbit as above.  Points within the purple region are too hot for water clouds to condense in these models.
 
-Broadband colors have signficiant constraining power for cloud properties when measured at multiple places along the orbit, particularly for the eccentric orbit, and for mid-range cloud sedimentation.  Especially for detection of cloud composition variablity during an orbit.
+.. .. image:: images/GJ876c-Model-phase-sampling-PhysicalSepvsTime-4phases-marked-whereH2Ocondensemarked.png
+..    :width: 100 %
+
+
+.. **So why do some models increase in brightness as they decrease in illuminated area (increase viewing phase)?**
+
+.. The plot below shows spectra for two cloud conditions and four different phases.  All models have f_sed = 1, and the case for k_zz = 1e11 and 1e9 are presented.  The f_sed = 1/k_zz = 1e11 case (blue) corresponds to the pink triangle curve in phase curve plots, which shows a dramatic brightening at higher phases, especially for redder passbands; the f_sed = 1/k_zz = 1e9 case (red) corresponds to the pink circle curve and does not show this behavior.
+
+.. On the right we show the contrast as a function of wavelength for all models, with the filter curved used in this analysis shown below in grey.  Fainter colors correspond to higher phase angles.  Phases :math:`<` 115 deg are within the region where water can condense while phases :math:`>` 115 deg are too hot for wzter clouds.  On the left we show the cloud optical depth (tau) as a function of altitude (parameterized by pressure) for the same models.  For the f_sed = 1/k_zz = 1e11 case (blue), which includes vigorous vertical mixing, the sulfer cloud optical depth increases for the hotter models.  Looking at the spectra, the hotter models are more reflective due to the thicker clouds, especially in redder passbands.  We observe the  opposite behavior for the k_zz = 1e9 case (red; less vigorous vertical mixing) where the cloud opacity and vetical thickness decreases for hotter models; colder models are more reflective for this case.  The effect of the cloud optical depth explains the phase curve for these models.
+
+.. .. image:: images/GJ876c-spectra-fsed1-wOPD.png
+..    :width: 100 %
+
+.. The plot below shows the same parameters for f_sed = 6 (the higher f_sed corresponds to thinner clouds compared to the above plot with f_sed =1).  Here the effect of H2O clouds is clear.  For models with phases :math:`<` 115 deg water cloud condense between :math:`10^{0}` and :math:`10^{-1}` bars.  For hotter models with phases :math:`>` 115 deg the water clouds are absent and the overall cloud optical depth decreases, causing the jump seen in the phase curve for k_zz = 1e9 (orange circle curve).  
+
+.. .. image:: images/GJ876c-spectra-fsed6-wOPD.png
+..    :width: 100 %
+
+.. But why is that jump not seen in the phase curve for the k_zz = 1e11 case?  As seen in the above plot, cloud optical depth for the more vigorous mixing case is significantly less than the k_zz = 1e11 case here.
+
+.. The plot below show the opacity sources responsible for photo attenuation in these models: gas opacity (blue), cloud opacity (teal), and Rayleigh opacity (green).  The highest altitude (lowest pressure) source at any given wavelength is the dominant source in that region.  The top two plots show the f_sed = 6/k_zz = 1e9 models for the cooler (left; H2O+S8 clouds) and hotter (right; S8 clouds only).  For the H2O+S8 cloud models the clouds dominate in bluest wavelengths, and decrease in dominance as the H2O clouds are removed.
+
+.. .. image:: images/GJ876c-photo-attenuation-fsed6-kzz1e9-phase40.png
+..    :width: 49 %
+.. .. image:: images/GJ876c-photo-attenuation-fsed6-kzz1e9-phase140.png
+..    :width: 49 %
+
+.. For the k_zz = 1e11 case however, the clouds are so small and optically thin that they do not contribute to photon attenuation at all.  The spectrum is dominated by gas opacity everywhere except blueward of 0.5 um where Rayleigh dominates (seen as a decrease in contrast in that region in the above spectrum).  The removal of the H2O clouds makes no difference. These models match the cloud-free models in all meaningful respects.  **We will not be able to distinguish this cloud condition from the cloud-free condition.**
+
+.. .. image:: images/GJ876c-photo-attenuation-fsed6-kzz1e11-phase40.png
+..    :width: 49 %
+.. .. image:: images/GJ876c-photo-attenuation-fsed6-kzz1e11-phase140.png
+..    :width: 49 %
+
+
+.. Conclusion
+.. ~~~~~~~~~~
+
+.. Returning to the color-magnitude diagram:
+
+.. .. image:: images/GJ876c-cto1.0-contrast-vs-clouds-CMD-3phases.png
+..    :width: 100 %
+
+.. Broadband colors have signficiant constraining power for cloud properties when measured at multiple places along the orbit, particularly for the eccentric orbit, and for mid-range cloud sedimentation.  Especially for detection of cloud composition variablity during an orbit.

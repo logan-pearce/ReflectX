@@ -12,7 +12,9 @@ Currently ReflectX version 1 offers a grid of equilibrium gas giant models spann
 
 .. important::
 
-  .. Download Gas Giant models `here <https://zenodo.org/records/18315998>`_
+.. image:: https://zenodo.org/badge/DOI/10.5281/zenodo.24615076.svg
+  :target: https://doi.org/10.5281/zenodo.24615076
+`Download the model grid <https://doi.org/10.5281/zenodo.24615076>`_
 
 
 .. note::
@@ -40,7 +42,7 @@ Changelog
 
 **1.0.3 (2026-09-11)**
 
-* Addition of a few new function for loading custom models
+* Addition of a few new functions for loading custom models
 
 **1.0.2 (2026-09-09)**
 
@@ -52,4 +54,4 @@ Changelog
 
 **1.0.0 (2026-03-07)**
 
-* Initial release of gas giant model set
+* Initial release
