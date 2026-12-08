@@ -2,7 +2,9 @@ ReflectX Gas Giant Grid
 =======================
 
 .. important::
-  Download Gas Giant models `here <https://zenodo.org/records/18315998>`_
+.. image:: https://zenodo.org/badge/DOI/10.5281/zenodo.24615076.svg
+  :target: https://doi.org/10.5281/zenodo.24615076
+`Download the models <https://doi.org/10.5281/zenodo.24615076>`_
   
 
 

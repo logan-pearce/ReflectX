@@ -11,10 +11,9 @@ ReflectX
 Currently ReflectX version 1 offers a grid of equilibrium gas giant models spanning star and planet parameters, see the Gas Giant Grid page for more.  If you want a bespoke model of a specific planet, please email Logan Pearce lapearce@umich.edu and we're happy to collaborate!
 
 .. important::
-
-.. image:: https://zenodo.org/badge/DOI/10.5281/zenodo.24615076.svg
-  :target: https://doi.org/10.5281/zenodo.24615076
-`Download the model grid <https://doi.org/10.5281/zenodo.24615076>`_
+  .. image:: https://zenodo.org/badge/DOI/10.5281/zenodo.24615076.svg
+    :target: https://doi.org/10.5281/zenodo.24615076
+  `Download the model grid <https://doi.org/10.5281/zenodo.24615076>`_
 
 
 .. note::
