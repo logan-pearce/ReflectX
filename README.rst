@@ -18,5 +18,48 @@ Finally, we produced a grid at R=1000 (ReflectXGasGiantGrid-R1000-noS8.tar.gz) t
   :target: https://doi.org/10.5281/zenodo.24615076
 `Download the models here <https://doi.org/10.5281/zenodo.24615076>`_
 
+If you use ReflectX please cite Pearce, Batalha, and Males (in review) (<-to be updated on publication)
+
+Dependencies
+------------
+
+ReflectX declares Python ``>3.9`` and the following package dependencies:
+
+* NumPy, SciPy, and Astropy
+* Matplotlib and corner
+* xarray, h5py, and h5netcdf
+
+The package also imports pandas, which is installed as a dependency of xarray.
+Install ReflectX and its dependencies with:
+
+.. code-block:: bash
+
+   python -m pip install ReflectX
+
+
 More at:
 `https://reflectx.readthedocs.io/en/latest/index.html <https://reflectx.readthedocs.io/en/latest/index.html>`_
+
+
+Changelog
+---------
+
+**1.0.4 (2026-09-16)**
+
+* Added MKO Y filter
+
+**1.0.3 (2026-09-11)**
+
+* Addition of a few new functions for loading custom models
+
+**1.0.2 (2026-09-09)**
+
+* Addition of a few new functions and updated docs to correspond with submission of the model grid paper
+
+**1.0.1 (2026-03-07)**
+
+* Minor bug fix
+
+**1.0.0 (2026-03-07)**
+
+* Initial release
