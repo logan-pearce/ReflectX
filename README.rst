@@ -20,6 +20,9 @@ Finally, we produced a grid at R=1000 (ReflectXGasGiantGrid-R1000-noS8.tar.gz) t
 
 If you use ReflectX please cite Pearce, Batalha, and Males (in review) (<-to be updated on publication)
 
+Complete docs and API at:
+`https://reflectx.readthedocs.io/en/latest/index.html <https://reflectx.readthedocs.io/en/latest/index.html>`_
+
 Dependencies
 ------------
 
@@ -36,9 +39,6 @@ Install ReflectX and its dependencies with:
 
    python -m pip install ReflectX
 
-
-More at:
-`https://reflectx.readthedocs.io/en/latest/index.html <https://reflectx.readthedocs.io/en/latest/index.html>`_
 
 
 Changelog
