@@ -15,6 +15,8 @@ Currently ReflectX version 1 offers a grid of equilibrium gas giant models spann
     :target: https://doi.org/10.5281/zenodo.24615076
   `Download the model grid <https://doi.org/10.5281/zenodo.24615076>`_
 
+We also provide a suite of python functions for working with the models, available on PyPI and `installable via pip <installation.rst>`_.
+
 
 .. note::
 
