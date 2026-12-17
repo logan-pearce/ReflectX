@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ReflectX"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
     "numpy",
     "astropy",
@@ -32,3 +32,6 @@ Repository = "https://github.com/logan-pearce/ReflectX"
 
 [tool.setuptools.packages]
 find = {}
+
+[tool.setuptools.package-data]
+ReflectX = ["filters.nc"]

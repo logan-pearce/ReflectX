@@ -177,6 +177,7 @@ def ScaleModelToStar(model, distance):
 def GetFluxInFilter(wavelength, flux, filtername = None, filterwavelength = None, filtertransmission = None):
     ''' Compute the average flux in a filter by multiplying the spectrum by the filter transmission curve
     and dividing by the filter transmission curve
+    Eqn 7 in Pearce, Batalha, & Males 2026
     
     Args:
         wavelength (arr): wavelength array

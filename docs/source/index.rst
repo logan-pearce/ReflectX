@@ -35,6 +35,10 @@ Contents
 
 Changelog
 ---------
+**1.0.5 (2026-12-17)**
+
+* Minor bug fix
+
 **1.0.4 (2026-09-16)**
 
 * Added MKO Y filter
