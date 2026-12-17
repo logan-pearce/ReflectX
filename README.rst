@@ -16,6 +16,7 @@ Finally, we produced a grid at R=1000 (ReflectXGasGiantGrid-R1000-noS8.tar.gz) t
 
 .. image:: https://zenodo.org/badge/DOI/10.5281/zenodo.24615076.svg
   :target: https://doi.org/10.5281/zenodo.24615076
+
 `Download the models here <https://doi.org/10.5281/zenodo.24615076>`_
 
 If you use ReflectX please cite Pearce, Batalha, and Males (in review) (<-to be updated on publication)
