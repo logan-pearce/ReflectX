@@ -288,3 +288,71 @@ def LoadCustomModel(filename):
                 recurse(subgrp, full_path)
         recurse(f)
     return loaded
+
+def InterpolateModel(path, teff, planet, CtoO, teq, phase=0, interpolate='teff',
+                      bracket=None, clouds = None):
+    """Load a model or linearly interpolate it along stellar or equilibrium temperature.
+
+    Args:
+        path (str): Root directory containing the model grid.
+        teff (int): Stellar effective temperature to load or interpolate to.
+        planet (str): Planet model category accepted by :func:`LoadModel`.
+        CtoO (float): Planet carbon-to-oxygen ratio accepted by :func:`LoadModel`.
+        teq (int): Planet equilibrium temperature to load or interpolate to.
+        phase (int): Viewing phase in degrees; defaults to 0.
+        interpolate (str): Parameter to interpolate, either ``"teff"`` or ``"teq"``.
+        bracket (tuple, optional): Lower and upper grid values to use. If omitted,
+            the nearest grid values enclosing the requested temperature are used.
+        clouds (dict, optional): Cloud parameters accepted by :func:`LoadModel`.
+
+    Returns:
+        tuple: Wavelength, planet-to-star flux ratio, and stellar flux arrays.
+        For an exact grid match, wavelength is a NumPy array; for an interpolated
+        result, it is the wavelength coordinate from the loaded xarray dataset.
+
+    Raises:
+        ValueError: If ``interpolate`` is not ``"teff"`` or ``"teq"``.
+    """
+    TeffDict = {
+            3000:{'Radius':0.2, 'Mass':0.16},
+            3500:{'Radius':0.45, 'Mass':0.44},
+            4000:{'Radius':0.63, 'Mass':0.64},
+            5000:{'Radius':0.8, 'Mass':0.8},
+            7000:{'Radius':1.7, 'Mass':1.5},
+        }
+    Teqs = [75, 100, 150, 180, 200, 250, 300, 500]
+    if interpolate == 'teff':
+        # Choose the stellar-temperature grid endpoints, unless explicitly supplied.
+        if bracket is not None:
+            t_lo, t_hi = bracket
+        else:
+            t_lo = max(t for t in TeffDict if t <= teff)
+            t_hi = min(t for t in TeffDict if t >= teff)
+        lo = LoadModel(path, t_lo, planet, CtoO, teq, phase=phase, clouds = clouds).sortby("wavelength")
+        if t_lo == t_hi:
+            return lo.wavelength.values, lo.fpfs.values, lo.starflux.values
+        hi = LoadModel(path, t_hi, planet, CtoO, teq, phase=phase, clouds = clouds).sortby("wavelength")
+        # Weight the upper model by the requested temperature's position in the bracket.
+        w = (teff - t_lo) / (t_hi - t_lo)
+
+    elif interpolate == 'teq':
+        # Choose the equilibrium-temperature grid endpoints.
+        if bracket is not None:
+                t_lo, t_hi = bracket
+        else:
+            t_lo = max(t for t in Teqs if t <= teq)
+            t_hi = min(t for t in Teqs if t >= teq)
+        lo = LoadModel(path, teff, planet, CtoO, t_lo, phase=phase, clouds = clouds).sortby("wavelength")
+        if t_lo == t_hi:
+            return lo.wavelength.values, lo.fpfs.values, lo.starflux.values
+        hi = LoadModel(path, teff, planet, CtoO, t_hi, phase=phase, clouds = clouds).sortby("wavelength")
+        # Weight the upper model by the requested temperature's position in the bracket.
+        w = (teq - t_lo) / (t_hi - t_lo)
+
+    else:
+        raise ValueError(f"Unknown interpolation mode: {interpolate!r}")
+    wave = lo.wavelength
+    # Blend the planet-to-star flux ratio and stellar flux with the same weight.
+    fpfs = (1 - w) * lo.fpfs.values + w * hi.fpfs.values
+    star = (1 - w) * lo.starflux.values + w * hi.starflux.values
+    return wave, fpfs, star
